@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Presentazione 5 pagine</title>
+
+    <!-- Stili base -->
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4/dist/reveal.css">
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4/dist/theme/black.css">
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown>
+          <textarea data-template>
+# Pagina 1
+Questa è la prima slide.
+
+---
+
+# Pagina 2
+Contenuto della seconda slide.
+
+---
+
+# Pagina 3
+Ancora contenuti qui.
+
+---
+
+# Pagina 4
+Quasi alla fine!
+
+---
+
+# Pagina 5
+Ultima pagina della presentazione.
+          </textarea>
+        </section>
+      </div>
+    </div>
+
+    <!-- Script reveal.js -->
+    <script src="https://unpkg.com/reveal.js@4/dist/reveal.js"></script>
+    <script src="https://unpkg.com/reveal.js@4/plugin/markdown/markdown.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        transition: 'slide',
+        plugins: [ RevealMarkdown ]
+      });
+    </script>
+  </body>
+</html>
